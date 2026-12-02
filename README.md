@@ -1,6 +1,6 @@
-# Easy to learn — Digital Marketing Website
+# Vijeth Digital — Digital Marketing Agency Website
 
-A single-page website for **Easy to learn**, a digital marketing education brand.
+A marketing-services website for **Vijeth Digital**, focused on SEO and practical digital marketing support for small businesses.
 
 ## Features
 
@@ -13,7 +13,7 @@ A single-page website for **Easy to learn**, a digital marketing education brand
 ## Project Structure
 
 ```
-easy-to-learn/
+digital-marketing/
 ├── index.html
 ├── css/styles.css
 ├── js/main.js
@@ -28,7 +28,7 @@ easy-to-learn/
 **Option 2:** Run a local server:
 
 ```powershell
-cd C:\Users\Vijeth\Projects\easy-to-learn
+cd C:\Users\Vijeth\Projects\Digital-Marketing
 python -m http.server 8080
 ```
 
